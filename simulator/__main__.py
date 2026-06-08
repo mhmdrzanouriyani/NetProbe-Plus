@@ -1,0 +1,6 @@
+"""``python -m simulator`` entrypoint forwarding to ``simulator.proxy``."""
+
+from .proxy import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
